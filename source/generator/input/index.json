@@ -4,7 +4,7 @@
 		"backgrounds": {
 			"canvases": {
 				"business-card": {
-					"colorThemes": ["black", "white"],
+					"colorStyles": ["black", "white"],
 					"directions": ["left-to-right"]
 				}
 			}
