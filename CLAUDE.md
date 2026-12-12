@@ -75,11 +75,14 @@ this repository only holds the inputs and the output:
   corners, 45° diagonals, on the 32×32 grid, with Sharadox's template guides:
   - stems `x` 0–4 (M), 14–18 (shared by M and P) and 28–32 (M), full height;
   - two diagonals 4 wide on the guide diagonals, from the top corners to the
-    center (16, 16), cut flush with the edges (2.828125, as in Sharadox's
-    icon);
-  - the P bowl: a top bar `y` 0–4 and a bottom bar `y` 14–18 between the
-    middle and right stems; the right diagonal crosses it, leaving two
-    triangular counters (evenodd holes, drawn clockwise like the outline).
+    center (16, 16), cut flush with the edges (2√2 = 2.828427);
+  - the P bowl: a circle on the line centers of the top-right quadrant
+    (center (23, 9), radius 7, so outer radius 9 and inner radius 5), only its
+    right half kept, joined to the middle stem by a top bar `y` 0–4 and a
+    bottom bar `y` 14–18 (`x` up to 23). The right diagonal crosses it,
+    leaving two counters (evenodd holes, drawn clockwise like the outline).
+    The curves are SVG arcs (`A r r 0 0 1 x y`); the generator keeps them
+    and rounds only the straight external corners.
 
   The `rounded` and `circle` versions are generated from it.
 
