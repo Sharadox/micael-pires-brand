@@ -98,3 +98,30 @@ Then expect a clean result: check with `git status`, render previews (see
 Sharadox's CLAUDE.md and the generator playbook), and run Prettier
 (`npx prettier@3.7.4 --check "source/**/*.svg" CLAUDE.md README.md source/README.md`,
 the CI check).
+
+## Decision log and open items (moved from the local agent memory, 2026-12-12)
+
+From 2026-12-12 the user develops only on the VPS. The working agreement in
+Sharadox Brand's CLAUDE.md applies here too (merge into `development` without
+asking until the brand is finished, always regenerate, report with links).
+Report links for this brand: the same rounded QR-code back cards under this
+repo's `source/`, and the icon (`source/icon/<corner>/black/brand/index.svg`)
+when it changed.
+
+- 2026-12-11: repo created by the user for "Micael Pires": same assets,
+  guidelines and colors as Sharadox; no description, so the logotype +
+  description assets are just the logotype (`logotype.add: []`, and the
+  business-card front only in `left-to-right`). Email
+  `contact@micaelpires.com`, website `https://micaelpires.com`.
+- The repo is in the Sharadox organization and allowed despite the
+  hands-off rule. The token is Sharadox Brand's, extended by the user to
+  this repo (2026-12-11).
+- 2026-12-11 icon correction (user): the 3 vertical stems and the 2 45°
+  diagonals from the top corners to the center were right; the P bowl had to
+  be curved: "draw a circle on the top right quadrant and only keep the
+  right part", joined to the middle stem by horizontal bars. This matches
+  the earlier, unfinished icon the user had (`~/output/micael-pires-icon.svg`
+  locally). It needed arc support in the generator's corner rounding.
+- Every QR and print decision follows Sharadox (see its decision log).
+- Open: the user hasn't reviewed the Micael Pires cards yet; give feedback
+  on the icon when asked.
